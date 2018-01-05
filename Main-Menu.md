@@ -9,8 +9,8 @@ The remaining buttons each go to their respective menus; press the links below t
 
 * [Access](https://github.com/OpenCollarTeam/OpenCollar/wiki/Access)
 * [Animations](https://github.com/OpenCollarTeam/OpenCollar/wiki/Animations)
-* [Apps]
-* [Leash]
-* [RLV]
-* [Settings]
-* [Help / About]
+* [Apps](https://github.com/OpenCollarTeam/OpenCollar/wiki/Apps)
+* [Leash](https://github.com/OpenCollarTeam/OpenCollar/wiki/Leash)
+* [RLV](https://github.com/OpenCollarTeam/OpenCollar/wiki/RLV)
+* [Settings](https://github.com/OpenCollarTeam/OpenCollar/wiki/Settings)
+* [Help / About](https://github.com/OpenCollarTeam/OpenCollar/wiki/Help-About)
