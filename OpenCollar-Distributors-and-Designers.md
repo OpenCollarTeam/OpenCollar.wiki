@@ -104,7 +104,7 @@ Collar Accessories
 Marketplace: [https://marketplace.secondlife.com/stores/195166](https://marketplace.secondlife.com/stores/195166)
 
 Gatatem, Catspaw Creations    
-Designer collars from 99L to 500L  
+Designer collars from Free to 499L  
 Inworld Shop  
 [http://maps.secondlife.com/secondlife/Vineyard%20Isle%20Valley/33/113/1003](http://maps.secondlife.com/secondlife/Vineyard%20Isle%20Valley/33/113/1003)  
 
