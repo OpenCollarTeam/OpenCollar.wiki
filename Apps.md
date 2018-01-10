@@ -26,8 +26,8 @@ To send the wearer to a bookmark:  From the Main menu go to Apps > Bookmarks and
 
 
 ### Save
-Opens a dialog window where you can enter a name for the wearer's current location. Use a short name that's easy to remember and looks good on a button.  Pressing "submit" adds the name to the bookmarks menu.   
-If you want to add a location remotely, that is, different coordinates from the wearer's current location:  
+Opens a dialog window where you can enter a name for the wearer's current location, to create a bookmark for that location. Use a short name that's easy to remember and looks good on a button.  Pressing "submit" adds the name to the bookmarks menu.   
+If you want to add a location remotely, that is, using different coordinates from the wearer's current location:  
 * Press Save.    
 * Enter the desired slurl. Press submit.  
 * You will get a second dialog window where you enter the name for the bookmark.
@@ -39,7 +39,6 @@ Prints the bookmarks settings to enter into the bookmarks notecard.  New bookmar
 ### Remove
 Removes selected bookmarks from the menu.
 
-To send the wearer to a bookmark,
 
 # Titler
 Sets a line of text on the avatar.  Requires the FloatText prim to work.
