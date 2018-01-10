@@ -16,9 +16,11 @@ Increases or decreases the sound volume of the bell.
 
 # Bookmarks
 Bookmarks allows anyone with collar access to enter locations around the grid and teleport you to those locations.  Bookmarks makes it unnecessary to add landmarks to the collar for teleportation.
+> [prefix] bookmarks  
+calls the menu
 
 ### Save
-Opens a dialog window where you can enter a name for the wearer's current location. Pressing "submit" adds the name to the bookmarks menu.   
+Opens a dialog window where you can enter a name for the wearer's current location. Use a short name that's easy to remember and looks good on a button.  Pressing "submit" adds the name to the bookmarks menu.   
 If you want to add a location remotely, that is, different coordinates from the wearer's current location:  
 * Press Save.    
 * Enter the desired slurl. Press submit.  
@@ -30,6 +32,8 @@ Prints the bookmarks settings to enter into the bookmarks notecard.  New bookmar
 
 ### Remove
 Removes selected bookmarks from the menu.
+
+To send the wearer to a bookmark,
 
 # Titler
 Sets a line of text on the avatar.  Requires the FloatText prim to work.
