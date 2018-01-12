@@ -42,6 +42,10 @@ girlyimp, Poppy's Hangout
 Playground  
 [http://maps.secondlife.com/secondlife/Horizon%20Island/94/23/3009](http://maps.secondlife.com/secondlife/Horizon%20Island/94/23/3009)
 
+HaydenPryce, Xaara  
+D/s Community, Art Gallery and Theater  
+[http://maps.secondlife.com/secondlife/Xaara/50/65/22](http://maps.secondlife.com/secondlife/Xaara/50/65/22)
+
 Hoodoo Usher, Damsel Bondage Club and Rambling Rose  
 Furry Friendly Bondage Clubs  
 Damsel Bondage Club  
