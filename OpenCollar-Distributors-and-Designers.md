@@ -2,6 +2,10 @@
 
 # List of Distributors
 
+Broken Swords, Valnor  
+Female Dominated Medieval themed Fantasy Roleplay (RLV & GM enforced)  
+[http://maps.secondlife.com/secondlife/Valnor%20Isle/95/194/1001](http://maps.secondlife.com/secondlife/Valnor%20Isle/95/194/1001)
+
 Cara Lionheart, Hidden Serenity  
 Shops and Club  
 [http://maps.secondlife.com/secondlife/Hidden%20Serenity/149/124/1264](http://maps.secondlife.com/secondlife/Hidden%20Serenity/149/124/1264)
@@ -57,9 +61,17 @@ Mslarah, Larah's Playground
 Club and RLV Playground  
 [http://maps.secondlife.com/secondlife/Isla%20de%20Mujeres/189/39/23](http://maps.secondlife.com/secondlife/Isla%20de%20Mujeres/189/39/23)
 
+Oceandog Mubble, The Silver Shard  
+Medieval Fantasy Roleplay  
+[http://maps.secondlife.com/secondlife/Silver%20Shard/121/70/502](http://maps.secondlife.com/secondlife/Silver%20Shard/121/70/502)
+
 Rufusjack, The Unowned  
 Beach Club  
 [http://maps.secondlife.com/secondlife/Ringo/49/39/26](http://maps.secondlife.com/secondlife/Ringo/49/39/26)
+
+Seth Ock, Griseus Farms  
+roleplay for human livestock, medical play, and alien abductions  
+http://maps.secondlife.com/secondlife/CrAzYToWn/61/190/24  
 
 Silkie Sabra, K-Bar West  
 Western themed D/s roleplay    
@@ -68,9 +80,17 @@ RLV Communities Free Zone, Dance Hall and Sandbox
 Mainland Shop  
 [http://maps.secondlife.com/secondlife/Claris%20Beck/219/251/54](http://maps.secondlife.com/secondlife/Claris%20Beck/219/251/54)
 
+Sylta Marabana, Lausanne  
+Playground  
+[http://maps.secondlife.com/secondlife/Lausanne/165/26/2401](http://maps.secondlife.com/secondlife/Lausanne/165/26/2401)
+
 Toy Wylie, Wylieville, Toy's Toys  
 Inworld Playground and Shop  
 [http://maps.secondlife.com/secondlife/Sheridan/208/175/29](http://maps.secondlife.com/secondlife/Sheridan/208/175/29)
+
+Weard Welty, Xegul  
+Roleplay, RLV Playground  
+[http://maps.secondlife.com/secondlife/Xegul/175/47/59](http://maps.secondlife.com/secondlife/Xegul/175/47/59)
 
 # List of Designer / Distributors
 
