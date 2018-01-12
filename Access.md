@@ -33,3 +33,11 @@ This allows the collar only to block named avatars from using the collar.  Use s
 
 >Add to the Blocklist: [prefix] add block [name or UUID]  
 >Remove from the Blocklist: [prefix] rm block [name or UUID]
+
+## Access List
+When pressed, delivers a readout of the current access list to chat.  Available to owners and wearers.  
+> [prefix] list  
+
+## Runaway  
+Clears the Access List and resets the collar to default settings.  Available to wearer only.  
+> [prefix] runaway
