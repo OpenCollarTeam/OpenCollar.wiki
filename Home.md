@@ -35,6 +35,9 @@ Please report any bugs you find or feature requests to the OpenCollar bug tracke
 
 [Developer\Designer Documentation]
 
+Thanks to Davros for posting a very detailed post on how to set up RLV folders with OpenCollar :
+[RLV Guide] (https://davrosharkness.wordpress.com/2018/01/31/rlv-folders/)
+
 [Designer Instructions]   
 >[Reserved Names]   
 >[Variable Naming Guide]   
