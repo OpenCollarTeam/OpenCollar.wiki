@@ -1,9 +1,8 @@
-# This User Guide is available at [https://opencollar.cc/docs/Complete-User-Guide](https://opencollar.cc/docs/Complete-User-Guide) and is kept updated there.
 
 [Quick User Guide](https://github.com/OpenCollarTeam/OpenCollar/wiki/OpenCollar-Quick-User-Guide) | [Distributors and Design Partners](https://github.com/OpenCollarTeam/OpenCollar/wiki/OpenCollar-Distributors-and-Designers) | [Social Partners](https://github.com/OpenCollarTeam/OpenCollar/wiki/OpenCollar-Social-Partner-Locations)
 # Introduction
 
-This is the Complete User Guide.  You can contribute to any of the pages indexed here.
+**This page is available at [https://opencollar.cc/docs/Complete-User-Guide])https://opencollar.cc/docs/Complete-User-Guide) and is updated there, please change your bookmark!**
 
 OpenCollar (OC) is a set of scripts for a D/s collar similar to other scripted collars in Second Life.
 Unlike most other collars, however, OpenCollar is open source.  You can read more about what that means at the [Open Source Initiative](https://opensource.org/osd-annotated).
