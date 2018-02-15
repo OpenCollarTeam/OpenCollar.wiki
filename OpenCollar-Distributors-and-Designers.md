@@ -1,6 +1,6 @@
 [Quick User Guide](https://github.com/OpenCollarTeam/OpenCollar/wiki/OpenCollar-Quick-User-Guide) | [Complete User Guide](https://github.com/OpenCollarTeam/OpenCollar/wiki/Complete-User-Guide) | [Social Partners](https://github.com/OpenCollarTeam/OpenCollar/wiki/OpenCollar-Social-Partner-Locations) 
 
-**This list is available and kept updated at [https://opencollar.cc/OpenCollar-Distributors-and-Designers](https://opencollar.cc/OpenCollar-Distributors-and-Designers).** Please change your bookmarks !
+**This list is available and kept updated at [https://opencollar.cc/OpenCollar-Distributors-and-Designers](https://opencollar.cc/OpenCollar-Distributors-and-Designers). Please change your bookmarks!**
 
 # List of Distributors
 
