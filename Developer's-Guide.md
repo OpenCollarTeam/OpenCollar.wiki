@@ -87,7 +87,8 @@ Key: avatar
 Sends a message to avatar specified with 'avatar'. The first character of the message MUST be a 0 or 1, stating whether this message must also be sent to the wearer of the OC device, (0 = FALSE, 1 = TRUE). Examples:
 * `llMessageLinked(LINK_DIALOG, NOTIFY, "0Private message for 'avatar' only.", avatar);`
 * `llMessageLinked(LINK_DIALOG, NOTIFY, "1Very special feature now enabled.", avatar);`
-* `llMessageLinked(LINK_DIALOG, NOTIFY, "1This message will only be sent once", g_kWearer);` 
+* `llMessageLinked(LINK_DIALOG, NOTIFY, "1This message will only be sent once", g_kWearer);`
+
 The message in last example will only be sent once, despite the '1' as its first character, because it already will be sent to the wearer (g_kWearer). 
 If avatar is in the same region, `llRegionSayTo()` will be used, otherwise `llInstantMessage()`, which will result in a 1 second penalty delay for the oc_dialog script. 
 Note: The message will be sent by the child prim, so its name, not the name of the root prim, will be used. 
