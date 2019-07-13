@@ -81,23 +81,17 @@ Used internally
 deprecated(?)
 
 ### NOTIFY (1002)
+LinkNumber: LINK_DIALOG 
+Key: avatar 
 
-LinkNumber: LINK_DIALOG
-Key: avatar
-
-Sends a message to avatar specified with 'id'. The first character of the message MUST be a 0 or 1, stating whether this message must also be sent to the wearer of the OC device, (0 = FALSE, 1 = TRUE). Examples:
+Sends a message to avatar specified with 'avatar'. The first character of the message MUST be a 0 or 1, stating whether this message must also be sent to the wearer of the OC device, (0 = FALSE, 1 = TRUE). Examples:
 * `llMessageLinked(LINK_DIALOG, NOTIFY, "0Private message for 'avatar' only.", avatar);`
 * `llMessageLinked(LINK_DIALOG, NOTIFY, "1Very special feature now enabled.", avatar);`
 * `llMessageLinked(LINK_DIALOG, NOTIFY, "1This message will only be sent once", g_kWearer);`  
 The message in last example will only be sent once, despite the '1' as its first character, because it already will be sent to the wearer (g_kWearer).  
 If avatar is in the same region, `llRegionSayTo()` will be used, otherwise `llInstantMessage()`, which will result in a 1 second penalty delay for the oc_dialog script.  
-The following tokens will be substituted in the message:
-* %PREFIX%
-* %CHANNEL%
-* %DEVICETYPE%
-* %WEARERNAME%
-* %NOACCESS%    (will be replaced with "Access denied")  
-Note: The message will be sent by the child prim, so its name, not the name of the root prim, will be used.
+Note: The message will be sent by the child prim, so its name, not the name of the root prim, will be used. 
+See also: [Substitution tokens](#Substitution%20tokens)
 
 ### NOTIFY_OWNERS (1003)
 LinkNumber: LINK_DIALOG  
@@ -221,3 +215,11 @@ Send to inform plugins that RLV is enabled now, no message or key needed
 ### CMD_PARTICLE (20000)
 
 ### CMD_LEASH_SENSOR (20001)
+
+# Substitution Tokens
+The following tokens will be substituted in output functions like NOTIFY, SAY, DIALOG, etc.:
+* %PREFIX%
+* %CHANNEL%
+* %DEVICETYPE%
+* %WEARERNAME%
+* %NOACCESS%    (will be replaced with "Access denied")  
